@@ -1,31 +1,31 @@
 {
- "generated_at_utc": "2026-12-03T12:47:57+00:00",
+ "generated_at_utc": "2026-12-04T00:47:02+00:00",
  "markets": {
   "BTCUSDT": {
-   "regime": "lateral",
-   "last_bar_utc": "2026-12-03T04:00+00:00",
-   "close": 56173.55,
-   "ema200": 66176.07,
+   "regime": "baixa",
+   "last_bar_utc": "2026-12-03T20:00+00:00",
+   "close": 52853.16,
+   "ema200": 65653.46,
    "ema200_rising": false,
-   "adx": 16.9,
+   "adx": 29.8,
    "source": "Binance spot klines (https://data-api.binance.vision/api/v3/klines)"
   },
   "ETHUSDT": {
-   "regime": "lateral",
-   "last_bar_utc": "2026-12-03T04:00+00:00",
-   "close": 1577.72,
-   "ema200": 1885.13,
+   "regime": "baixa",
+   "last_bar_utc": "2026-12-03T20:00+00:00",
+   "close": 1614.46,
+   "ema200": 1873.15,
    "ema200_rising": false,
-   "adx": 16.3,
+   "adx": 21.6,
    "source": "Binance spot klines (https://data-api.binance.vision/api/v3/klines)"
   },
   "SOLUSDT": {
-   "regime": "lateral",
-   "last_bar_utc": "2026-12-03T04:00+00:00",
-   "close": 67.07,
-   "ema200": 79.12,
+   "regime": "baixa",
+   "last_bar_utc": "2026-12-03T20:00+00:00",
+   "close": 68.76,
+   "ema200": 78.64,
    "ema200_rising": false,
-   "adx": 14.5,
+   "adx": 24.3,
    "source": "Binance spot klines (https://data-api.binance.vision/api/v3/klines)"
   }
  },
