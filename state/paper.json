@@ -9,17 +9,17 @@
  "halted": null,
  "books": {
   "BTCUSDT": {
-   "last_bar": 1796400000000,
+   "last_bar": 1796428800000,
    "position": null,
    "pending": null
   },
   "ETHUSDT": {
-   "last_bar": 1796400000000,
+   "last_bar": 1796428800000,
    "position": null,
    "pending": null
   },
   "SOLUSDT": {
-   "last_bar": 1796400000000,
+   "last_bar": 1796428800000,
    "position": null,
    "pending": null
   }
@@ -298,8 +298,12 @@
   [
    "2026-12-04T23:51+00:00",
    10000.0
+  ],
+  [
+   "2026-12-05T07:13+00:00",
+   10000.0
   ]
  ],
  "alerts": [],
- "last_run_utc": "2026-12-04T23:51+00:00"
+ "last_run_utc": "2026-12-05T07:13+00:00"
 }
