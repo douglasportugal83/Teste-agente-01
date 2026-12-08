@@ -2,8 +2,8 @@
   "symbol": "SOLUSDT",
   "interval": "4h",
   "source": "Binance spot klines (https://data-api.binance.vision/api/v3/klines)",
-  "fetched_at_utc": "2026-12-08T07:38:31+00:00",
-  "first_bar_utc": "2022-12-08T08:00+00:00",
-  "last_bar_utc": "2026-12-08T00:00+00:00",
+  "fetched_at_utc": "2026-12-08T10:40:24+00:00",
+  "first_bar_utc": "2022-12-08T12:00+00:00",
+  "last_bar_utc": "2026-12-08T04:00+00:00",
   "bars": 8765
 }
