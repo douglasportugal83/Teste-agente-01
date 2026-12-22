@@ -2,8 +2,8 @@
   "symbol": "BTCUSDT",
   "interval": "4h",
   "source": "Binance spot klines (https://data-api.binance.vision/api/v3/klines)",
-  "fetched_at_utc": "2026-12-22T03:52:32+00:00",
-  "first_bar_utc": "2022-12-22T04:00+00:00",
-  "last_bar_utc": "2026-12-21T20:00+00:00",
+  "fetched_at_utc": "2026-12-22T06:21:36+00:00",
+  "first_bar_utc": "2022-12-22T08:00+00:00",
+  "last_bar_utc": "2026-12-22T00:00+00:00",
   "bars": 8765
 }
