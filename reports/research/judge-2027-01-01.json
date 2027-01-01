@@ -1,0 +1,1131 @@
+{
+ "generated_at_utc": "2027-01-01T09:14:03+00:00",
+ "settings": {
+  "is_permutations": 1000,
+  "wf_permutations": 200,
+  "costs_per_side": 0.0015,
+  "interval": "4h"
+ },
+ "results": [
+  {
+   "family": "donchian_breakout",
+   "market": "BTCUSDT",
+   "regime": "alta",
+   "data": {
+    "symbol": "BTCUSDT",
+    "interval": "4h",
+    "source": "Binance spot klines (https://data-api.binance.vision/api/v3/klines)",
+    "fetched_at_utc": "2027-01-01T09:13:55+00:00",
+    "first_bar_utc": "2023-01-01T12:00+00:00",
+    "last_bar_utc": "2027-01-01T04:00+00:00",
+    "bars": 8765
+   },
+   "split": {
+    "dev": [
+     "2023-02-13 20:00",
+     "2025-12-31 20:00"
+    ],
+    "holdout": [
+     "2026-01-01 00:00",
+     "2027-01-01 04:00"
+    ]
+   },
+   "gates": {
+    "1_in_sample": {
+     "pass": false,
+     "net_return": 1.0083922745705118,
+     "max_dd": 0.11636411713344386,
+     "trades": 34,
+     "win_rate": 0.5294117647058824,
+     "profit_factor": 2.868512784992445,
+     "longest_losing_streak": 3,
+     "worst_month": [
+      "2024-04",
+      -0.04547012079288071
+     ],
+     "avg_trade": 0.02292129068033764,
+     "buy_hold_full": 3.0253669863603188,
+     "buy_hold_in_regime": 2.185774033164371,
+     "hurdle": 2.185774033164371,
+     "robust_share": 1.0
+    }
+   },
+   "status": "morta",
+   "params_is": {
+    "p": 40,
+    "stop": 3.0
+   },
+   "killed_at": "1_in_sample"
+  },
+  {
+   "family": "donchian_breakout",
+   "market": "ETHUSDT",
+   "regime": "alta",
+   "data": {
+    "symbol": "ETHUSDT",
+    "interval": "4h",
+    "source": "Binance spot klines (https://data-api.binance.vision/api/v3/klines)",
+    "fetched_at_utc": "2027-01-01T09:13:55+00:00",
+    "first_bar_utc": "2023-01-01T12:00+00:00",
+    "last_bar_utc": "2027-01-01T04:00+00:00",
+    "bars": 8765
+   },
+   "split": {
+    "dev": [
+     "2023-02-13 20:00",
+     "2025-12-31 20:00"
+    ],
+    "holdout": [
+     "2026-01-01 00:00",
+     "2027-01-01 04:00"
+    ]
+   },
+   "gates": {
+    "1_in_sample": {
+     "pass": true,
+     "net_return": 1.4059564663675577,
+     "max_dd": 0.2157283896245542,
+     "trades": 30,
+     "win_rate": 0.5,
+     "profit_factor": 2.7029549749941397,
+     "longest_losing_streak": 4,
+     "worst_month": [
+      "2023-03",
+      -0.1236167007768616
+     ],
+     "avg_trade": 0.03464549668874483,
+     "buy_hold_full": 0.9741968058249846,
+     "buy_hold_in_regime": 0.9212054807175769,
+     "hurdle": 0.9212054807175769,
+     "robust_share": 1.0
+    },
+    "2_is_permutation": {
+     "p_value": 0.018518518518518517,
+     "permutations": 593,
+     "beaten_by": 10,
+     "pass": false,
+     "early_stop": true
+    }
+   },
+   "status": "morta",
+   "params_is": {
+    "p": 40,
+    "stop": 3.0
+   },
+   "killed_at": "2_is_permutation"
+  },
+  {
+   "family": "donchian_breakout",
+   "market": "SOLUSDT",
+   "regime": "alta",
+   "data": {
+    "symbol": "SOLUSDT",
+    "interval": "4h",
+    "source": "Binance spot klines (https://data-api.binance.vision/api/v3/klines)",
+    "fetched_at_utc": "2027-01-01T09:13:56+00:00",
+    "first_bar_utc": "2023-01-01T12:00+00:00",
+    "last_bar_utc": "2027-01-01T04:00+00:00",
+    "bars": 8765
+   },
+   "split": {
+    "dev": [
+     "2023-02-13 20:00",
+     "2025-12-31 20:00"
+    ],
+    "holdout": [
+     "2026-01-01 00:00",
+     "2027-01-01 04:00"
+    ]
+   },
+   "gates": {
+    "1_in_sample": {
+     "pass": false,
+     "net_return": 1.7935811208511518,
+     "max_dd": 0.30525731285913116,
+     "trades": 32,
+     "win_rate": 0.53125,
+     "profit_factor": 2.547035781076811,
+     "longest_losing_streak": 3,
+     "worst_month": [
+      "2023-04",
+      -0.0818393786546251
+     ],
+     "avg_trade": 0.04187290382712375,
+     "buy_hold_full": 5.001444390948484,
+     "buy_hold_in_regime": 3.5283541658171282,
+     "hurdle": 3.5283541658171282,
+     "robust_share": 1.0
+    }
+   },
+   "status": "morta",
+   "params_is": {
+    "p": 60,
+    "stop": 3.0
+   },
+   "killed_at": "1_in_sample"
+  },
+  {
+   "family": "ema_pullback",
+   "market": "BTCUSDT",
+   "regime": "alta",
+   "data": {
+    "symbol": "BTCUSDT",
+    "interval": "4h",
+    "source": "Binance spot klines (https://data-api.binance.vision/api/v3/klines)",
+    "fetched_at_utc": "2027-01-01T09:13:55+00:00",
+    "first_bar_utc": "2023-01-01T12:00+00:00",
+    "last_bar_utc": "2027-01-01T04:00+00:00",
+    "bars": 8765
+   },
+   "split": {
+    "dev": [
+     "2023-02-13 20:00",
+     "2025-12-31 20:00"
+    ],
+    "holdout": [
+     "2026-01-01 00:00",
+     "2027-01-01 04:00"
+    ]
+   },
+   "gates": {
+    "1_in_sample": {
+     "pass": false,
+     "net_return": 0.4928208387708799,
+     "max_dd": 0.20980965636561288,
+     "trades": 80,
+     "win_rate": 0.4125,
+     "profit_factor": 1.516668791699972,
+     "longest_losing_streak": 8,
+     "worst_month": [
+      "2025-10",
+      -0.06417861591313556
+     ],
+     "avg_trade": 0.0063132714055836175,
+     "buy_hold_full": 3.0253669863603188,
+     "buy_hold_in_regime": 2.185774033164371,
+     "hurdle": 2.185774033164371,
+     "robust_share": 1.0
+    }
+   },
+   "status": "morta",
+   "params_is": {
+    "p": 10,
+    "stop": 3.0
+   },
+   "killed_at": "1_in_sample"
+  },
+  {
+   "family": "ema_pullback",
+   "market": "ETHUSDT",
+   "regime": "alta",
+   "data": {
+    "symbol": "ETHUSDT",
+    "interval": "4h",
+    "source": "Binance spot klines (https://data-api.binance.vision/api/v3/klines)",
+    "fetched_at_utc": "2027-01-01T09:13:55+00:00",
+    "first_bar_utc": "2023-01-01T12:00+00:00",
+    "last_bar_utc": "2027-01-01T04:00+00:00",
+    "bars": 8765
+   },
+   "split": {
+    "dev": [
+     "2023-02-13 20:00",
+     "2025-12-31 20:00"
+    ],
+    "holdout": [
+     "2026-01-01 00:00",
+     "2027-01-01 04:00"
+    ]
+   },
+   "gates": {
+    "1_in_sample": {
+     "pass": false,
+     "net_return": 0.045172496870365286,
+     "max_dd": 0.2555837010573784,
+     "trades": 58,
+     "win_rate": 0.3448275862068966,
+     "profit_factor": 1.133361691034589,
+     "longest_losing_streak": 9,
+     "worst_month": [
+      "2025-08",
+      -0.11287983524861933
+     ],
+     "avg_trade": 0.001967008160865971,
+     "buy_hold_full": 0.9741968058249846,
+     "buy_hold_in_regime": 0.9212054807175769,
+     "hurdle": 0.9212054807175769,
+     "robust_share": 0.16666666666666666
+    }
+   },
+   "status": "morta",
+   "params_is": {
+    "p": 20,
+    "stop": 3.0
+   },
+   "killed_at": "1_in_sample"
+  },
+  {
+   "family": "ema_pullback",
+   "market": "SOLUSDT",
+   "regime": "alta",
+   "data": {
+    "symbol": "SOLUSDT",
+    "interval": "4h",
+    "source": "Binance spot klines (https://data-api.binance.vision/api/v3/klines)",
+    "fetched_at_utc": "2027-01-01T09:13:56+00:00",
+    "first_bar_utc": "2023-01-01T12:00+00:00",
+    "last_bar_utc": "2027-01-01T04:00+00:00",
+    "bars": 8765
+   },
+   "split": {
+    "dev": [
+     "2023-02-13 20:00",
+     "2025-12-31 20:00"
+    ],
+    "holdout": [
+     "2026-01-01 00:00",
+     "2027-01-01 04:00"
+    ]
+   },
+   "gates": {
+    "1_in_sample": {
+     "pass": false,
+     "net_return": 0.9380514538835709,
+     "max_dd": 0.49524500756392364,
+     "trades": 70,
+     "win_rate": 0.4142857142857143,
+     "profit_factor": 1.6701694108866534,
+     "longest_losing_streak": 7,
+     "worst_month": [
+      "2024-01",
+      -0.15526164009979804
+     ],
+     "avg_trade": 0.014040039415370341,
+     "buy_hold_full": 5.001444390948484,
+     "buy_hold_in_regime": 3.5283541658171282,
+     "hurdle": 3.5283541658171282,
+     "robust_share": 0.8333333333333334
+    }
+   },
+   "status": "morta",
+   "params_is": {
+    "p": 20,
+    "stop": 2.0
+   },
+   "killed_at": "1_in_sample"
+  },
+  {
+   "family": "rsi_dip_bull",
+   "market": "BTCUSDT",
+   "regime": "alta",
+   "data": {
+    "symbol": "BTCUSDT",
+    "interval": "4h",
+    "source": "Binance spot klines (https://data-api.binance.vision/api/v3/klines)",
+    "fetched_at_utc": "2027-01-01T09:13:55+00:00",
+    "first_bar_utc": "2023-01-01T12:00+00:00",
+    "last_bar_utc": "2027-01-01T04:00+00:00",
+    "bars": 8765
+   },
+   "split": {
+    "dev": [
+     "2023-02-13 20:00",
+     "2025-12-31 20:00"
+    ],
+    "holdout": [
+     "2026-01-01 00:00",
+     "2027-01-01 04:00"
+    ]
+   },
+   "gates": {
+    "1_in_sample": {
+     "pass": false,
+     "net_return": 0.000979218287890049,
+     "max_dd": 0.28417645529353475,
+     "trades": 164,
+     "win_rate": 0.5792682926829268,
+     "profit_factor": 1.0359958555841302,
+     "longest_losing_streak": 6,
+     "worst_month": [
+      "2023-04",
+      -0.07598253603712979
+     ],
+     "avg_trade": 0.00030391817067070443,
+     "buy_hold_full": 3.0253669863603188,
+     "buy_hold_in_regime": 2.185774033164371,
+     "hurdle": 2.185774033164371,
+     "robust_share": 0.16666666666666666
+    }
+   },
+   "status": "morta",
+   "params_is": {
+    "p": 30,
+    "stop": 3.0
+   },
+   "killed_at": "1_in_sample"
+  },
+  {
+   "family": "rsi_dip_bull",
+   "market": "ETHUSDT",
+   "regime": "alta",
+   "data": {
+    "symbol": "ETHUSDT",
+    "interval": "4h",
+    "source": "Binance spot klines (https://data-api.binance.vision/api/v3/klines)",
+    "fetched_at_utc": "2027-01-01T09:13:55+00:00",
+    "first_bar_utc": "2023-01-01T12:00+00:00",
+    "last_bar_utc": "2027-01-01T04:00+00:00",
+    "bars": 8765
+   },
+   "split": {
+    "dev": [
+     "2023-02-13 20:00",
+     "2025-12-31 20:00"
+    ],
+    "holdout": [
+     "2026-01-01 00:00",
+     "2027-01-01 04:00"
+    ]
+   },
+   "gates": {
+    "1_in_sample": {
+     "pass": false,
+     "net_return": -0.16205704410112776,
+     "max_dd": 0.3726602097015401,
+     "trades": 142,
+     "win_rate": 0.5492957746478874,
+     "profit_factor": 0.9329218093585023,
+     "longest_losing_streak": 4,
+     "worst_month": [
+      "2024-10",
+      -0.11769883337630072
+     ],
+     "avg_trade": -0.0007803284448974734,
+     "buy_hold_full": 0.9741968058249846,
+     "buy_hold_in_regime": 0.9212054807175769,
+     "hurdle": 0.9212054807175769,
+     "robust_share": 0.0
+    }
+   },
+   "status": "morta",
+   "params_is": {
+    "p": 30,
+    "stop": 3.0
+   },
+   "killed_at": "1_in_sample"
+  },
+  {
+   "family": "rsi_dip_bull",
+   "market": "SOLUSDT",
+   "regime": "alta",
+   "data": {
+    "symbol": "SOLUSDT",
+    "interval": "4h",
+    "source": "Binance spot klines (https://data-api.binance.vision/api/v3/klines)",
+    "fetched_at_utc": "2027-01-01T09:13:56+00:00",
+    "first_bar_utc": "2023-01-01T12:00+00:00",
+    "last_bar_utc": "2027-01-01T04:00+00:00",
+    "bars": 8765
+   },
+   "split": {
+    "dev": [
+     "2023-02-13 20:00",
+     "2025-12-31 20:00"
+    ],
+    "holdout": [
+     "2026-01-01 00:00",
+     "2027-01-01 04:00"
+    ]
+   },
+   "gates": {
+    "1_in_sample": {
+     "pass": false,
+     "net_return": 0.21577733896276374,
+     "max_dd": 0.15285033786378788,
+     "trades": 35,
+     "win_rate": 0.5142857142857142,
+     "profit_factor": 1.5833128821435147,
+     "longest_losing_streak": 4,
+     "worst_month": [
+      "2023-04",
+      -0.0468058639579767
+     ],
+     "avg_trade": 0.0063043668322747045,
+     "buy_hold_full": 5.001444390948484,
+     "buy_hold_in_regime": 3.5283541658171282,
+     "hurdle": 3.5283541658171282,
+     "robust_share": 0.3333333333333333
+    }
+   },
+   "status": "morta",
+   "params_is": {
+    "p": 10,
+    "stop": 3.0
+   },
+   "killed_at": "1_in_sample"
+  },
+  {
+   "family": "bollinger_revert",
+   "market": "BTCUSDT",
+   "regime": "lateral",
+   "data": {
+    "symbol": "BTCUSDT",
+    "interval": "4h",
+    "source": "Binance spot klines (https://data-api.binance.vision/api/v3/klines)",
+    "fetched_at_utc": "2027-01-01T09:13:55+00:00",
+    "first_bar_utc": "2023-01-01T12:00+00:00",
+    "last_bar_utc": "2027-01-01T04:00+00:00",
+    "bars": 8765
+   },
+   "split": {
+    "dev": [
+     "2023-02-13 20:00",
+     "2025-12-31 20:00"
+    ],
+    "holdout": [
+     "2026-01-01 00:00",
+     "2027-01-01 04:00"
+    ]
+   },
+   "gates": {
+    "1_in_sample": {
+     "pass": false,
+     "net_return": -0.4528013747132874,
+     "max_dd": 0.47866290773764275,
+     "trades": 94,
+     "win_rate": 0.40425531914893614,
+     "profit_factor": 0.4876377242285347,
+     "longest_losing_streak": 13,
+     "worst_month": [
+      "2024-01",
+      -0.11619211008650998
+     ],
+     "avg_trade": -0.0062075977341276,
+     "buy_hold_full": 3.0253669863603188,
+     "buy_hold_in_regime": -0.0396769521122542,
+     "hurdle": 0.0,
+     "robust_share": 0.0
+    }
+   },
+   "status": "morta",
+   "params_is": {
+    "p": 2.5,
+    "stop": 3.0
+   },
+   "killed_at": "1_in_sample"
+  },
+  {
+   "family": "bollinger_revert",
+   "market": "ETHUSDT",
+   "regime": "lateral",
+   "data": {
+    "symbol": "ETHUSDT",
+    "interval": "4h",
+    "source": "Binance spot klines (https://data-api.binance.vision/api/v3/klines)",
+    "fetched_at_utc": "2027-01-01T09:13:55+00:00",
+    "first_bar_utc": "2023-01-01T12:00+00:00",
+    "last_bar_utc": "2027-01-01T04:00+00:00",
+    "bars": 8765
+   },
+   "split": {
+    "dev": [
+     "2023-02-13 20:00",
+     "2025-12-31 20:00"
+    ],
+    "holdout": [
+     "2026-01-01 00:00",
+     "2027-01-01 04:00"
+    ]
+   },
+   "gates": {
+    "1_in_sample": {
+     "pass": false,
+     "net_return": -0.40918814769978973,
+     "max_dd": 0.45788914986043716,
+     "trades": 205,
+     "win_rate": 0.5463414634146342,
+     "profit_factor": 0.8163498624518626,
+     "longest_losing_streak": 5,
+     "worst_month": [
+      "2025-06",
+      -0.07998054530669607
+     ],
+     "avg_trade": -0.002194543507105967,
+     "buy_hold_full": 0.9741968058249846,
+     "buy_hold_in_regime": 0.1545174851720054,
+     "hurdle": 0.1545174851720054,
+     "robust_share": 0.0
+    }
+   },
+   "status": "morta",
+   "params_is": {
+    "p": 1.5,
+    "stop": 3.0
+   },
+   "killed_at": "1_in_sample"
+  },
+  {
+   "family": "bollinger_revert",
+   "market": "SOLUSDT",
+   "regime": "lateral",
+   "data": {
+    "symbol": "SOLUSDT",
+    "interval": "4h",
+    "source": "Binance spot klines (https://data-api.binance.vision/api/v3/klines)",
+    "fetched_at_utc": "2027-01-01T09:13:56+00:00",
+    "first_bar_utc": "2023-01-01T12:00+00:00",
+    "last_bar_utc": "2027-01-01T04:00+00:00",
+    "bars": 8765
+   },
+   "split": {
+    "dev": [
+     "2023-02-13 20:00",
+     "2025-12-31 20:00"
+    ],
+    "holdout": [
+     "2026-01-01 00:00",
+     "2027-01-01 04:00"
+    ]
+   },
+   "gates": {
+    "1_in_sample": {
+     "pass": false,
+     "net_return": -0.3942987008095922,
+     "max_dd": 0.5691581280429872,
+     "trades": 60,
+     "win_rate": 0.38333333333333336,
+     "profit_factor": 0.6110408025244299,
+     "longest_losing_streak": 14,
+     "worst_month": [
+      "2025-02",
+      -0.12336556140314092
+     ],
+     "avg_trade": -0.007674288863828079,
+     "buy_hold_full": 5.001444390948484,
+     "buy_hold_in_regime": 0.13236519141210235,
+     "hurdle": 0.13236519141210235,
+     "robust_share": 0.0
+    }
+   },
+   "status": "morta",
+   "params_is": {
+    "p": 2.5,
+    "stop": 3.0
+   },
+   "killed_at": "1_in_sample"
+  },
+  {
+   "family": "rsi_range",
+   "market": "BTCUSDT",
+   "regime": "lateral",
+   "data": {
+    "symbol": "BTCUSDT",
+    "interval": "4h",
+    "source": "Binance spot klines (https://data-api.binance.vision/api/v3/klines)",
+    "fetched_at_utc": "2027-01-01T09:13:55+00:00",
+    "first_bar_utc": "2023-01-01T12:00+00:00",
+    "last_bar_utc": "2027-01-01T04:00+00:00",
+    "bars": 8765
+   },
+   "split": {
+    "dev": [
+     "2023-02-13 20:00",
+     "2025-12-31 20:00"
+    ],
+    "holdout": [
+     "2026-01-01 00:00",
+     "2027-01-01 04:00"
+    ]
+   },
+   "gates": {
+    "1_in_sample": {
+     "pass": false,
+     "net_return": -0.035034755301114884,
+     "max_dd": 0.08541879686517162,
+     "trades": 18,
+     "win_rate": 0.3333333333333333,
+     "profit_factor": 0.7812557005539325,
+     "longest_losing_streak": 5,
+     "worst_month": [
+      "2024-02",
+      -0.055568469020766176
+     ],
+     "avg_trade": -0.001888340321972745,
+     "buy_hold_full": 3.0253669863603188,
+     "buy_hold_in_regime": -0.0396769521122542,
+     "hurdle": 0.0,
+     "robust_share": 0.0
+    }
+   },
+   "status": "morta",
+   "params_is": {
+    "p": 25,
+    "stop": 3.0
+   },
+   "killed_at": "1_in_sample"
+  },
+  {
+   "family": "rsi_range",
+   "market": "ETHUSDT",
+   "regime": "lateral",
+   "data": {
+    "symbol": "ETHUSDT",
+    "interval": "4h",
+    "source": "Binance spot klines (https://data-api.binance.vision/api/v3/klines)",
+    "fetched_at_utc": "2027-01-01T09:13:55+00:00",
+    "first_bar_utc": "2023-01-01T12:00+00:00",
+    "last_bar_utc": "2027-01-01T04:00+00:00",
+    "bars": 8765
+   },
+   "split": {
+    "dev": [
+     "2023-02-13 20:00",
+     "2025-12-31 20:00"
+    ],
+    "holdout": [
+     "2026-01-01 00:00",
+     "2027-01-01 04:00"
+    ]
+   },
+   "gates": {
+    "1_in_sample": {
+     "pass": false,
+     "net_return": -0.07999244589318288,
+     "max_dd": 0.117307770607605,
+     "trades": 17,
+     "win_rate": 0.4117647058823529,
+     "profit_factor": 0.45899299094390467,
+     "longest_losing_streak": 4,
+     "worst_month": [
+      "2025-05",
+      -0.06225790266179054
+     ],
+     "avg_trade": -0.004729103925049314,
+     "buy_hold_full": 0.9741968058249846,
+     "buy_hold_in_regime": 0.1545174851720054,
+     "hurdle": 0.1545174851720054,
+     "robust_share": 0.0
+    }
+   },
+   "status": "morta",
+   "params_is": {
+    "p": 25,
+    "stop": 3.0
+   },
+   "killed_at": "1_in_sample"
+  },
+  {
+   "family": "rsi_range",
+   "market": "SOLUSDT",
+   "regime": "lateral",
+   "data": {
+    "symbol": "SOLUSDT",
+    "interval": "4h",
+    "source": "Binance spot klines (https://data-api.binance.vision/api/v3/klines)",
+    "fetched_at_utc": "2027-01-01T09:13:56+00:00",
+    "first_bar_utc": "2023-01-01T12:00+00:00",
+    "last_bar_utc": "2027-01-01T04:00+00:00",
+    "bars": 8765
+   },
+   "split": {
+    "dev": [
+     "2023-02-13 20:00",
+     "2025-12-31 20:00"
+    ],
+    "holdout": [
+     "2026-01-01 00:00",
+     "2027-01-01 04:00"
+    ]
+   },
+   "gates": {
+    "1_in_sample": {
+     "pass": false,
+     "net_return": -0.16702185846896056,
+     "max_dd": 0.18764071507409064,
+     "trades": 14,
+     "win_rate": 0.21428571428571427,
+     "profit_factor": 0.2015098638103699,
+     "longest_losing_streak": 4,
+     "worst_month": [
+      "2024-08",
+      -0.06728191429517949
+     ],
+     "avg_trade": -0.012609053429979974,
+     "buy_hold_full": 5.001444390948484,
+     "buy_hold_in_regime": 0.13236519141210235,
+     "hurdle": 0.13236519141210235,
+     "robust_share": 0.0
+    }
+   },
+   "status": "morta",
+   "params_is": {
+    "p": 25,
+    "stop": 3.0
+   },
+   "killed_at": "1_in_sample"
+  },
+  {
+   "family": "donchian_breakdown",
+   "market": "BTCUSDT",
+   "regime": "baixa",
+   "data": {
+    "symbol": "BTCUSDT",
+    "interval": "4h",
+    "source": "Binance spot klines (https://data-api.binance.vision/api/v3/klines)",
+    "fetched_at_utc": "2027-01-01T09:13:55+00:00",
+    "first_bar_utc": "2023-01-01T12:00+00:00",
+    "last_bar_utc": "2027-01-01T04:00+00:00",
+    "bars": 8765
+   },
+   "split": {
+    "dev": [
+     "2023-02-13 20:00",
+     "2025-12-31 20:00"
+    ],
+    "holdout": [
+     "2026-01-01 00:00",
+     "2027-01-01 04:00"
+    ]
+   },
+   "gates": {
+    "1_in_sample": {
+     "pass": false,
+     "net_return": -0.25455392374557173,
+     "max_dd": 0.38970885496225693,
+     "trades": 33,
+     "win_rate": 0.30303030303030304,
+     "profit_factor": 0.626967499867767,
+     "longest_losing_streak": 8,
+     "worst_month": [
+      "2024-04",
+      -0.07857810068920668
+     ],
+     "avg_trade": -0.006856095212171691,
+     "buy_hold_full": 3.0253669863603188,
+     "buy_hold_in_regime": 0.24617351868011653,
+     "hurdle": 0.24617351868011653,
+     "robust_share": 0.0
+    }
+   },
+   "status": "morta",
+   "params_is": {
+    "p": 20,
+    "stop": 2.0
+   },
+   "killed_at": "1_in_sample"
+  },
+  {
+   "family": "donchian_breakdown",
+   "market": "ETHUSDT",
+   "regime": "baixa",
+   "data": {
+    "symbol": "ETHUSDT",
+    "interval": "4h",
+    "source": "Binance spot klines (https://data-api.binance.vision/api/v3/klines)",
+    "fetched_at_utc": "2027-01-01T09:13:55+00:00",
+    "first_bar_utc": "2023-01-01T12:00+00:00",
+    "last_bar_utc": "2027-01-01T04:00+00:00",
+    "bars": 8765
+   },
+   "split": {
+    "dev": [
+     "2023-02-13 20:00",
+     "2025-12-31 20:00"
+    ],
+    "holdout": [
+     "2026-01-01 00:00",
+     "2027-01-01 04:00"
+    ]
+   },
+   "gates": {
+    "1_in_sample": {
+     "pass": false,
+     "net_return": -0.49920618409807793,
+     "max_dd": 0.5454122195596078,
+     "trades": 34,
+     "win_rate": 0.3235294117647059,
+     "profit_factor": 0.5287807961673266,
+     "longest_losing_streak": 5,
+     "worst_month": [
+      "2025-03",
+      -0.20001004151236368
+     ],
+     "avg_trade": -0.014677858888440665,
+     "buy_hold_full": 0.9741968058249846,
+     "buy_hold_in_regime": -0.12621896021641946,
+     "hurdle": 0.0,
+     "robust_share": 0.0
+    }
+   },
+   "status": "morta",
+   "params_is": {
+    "p": 20,
+    "stop": 3.0
+   },
+   "killed_at": "1_in_sample"
+  },
+  {
+   "family": "donchian_breakdown",
+   "market": "SOLUSDT",
+   "regime": "baixa",
+   "data": {
+    "symbol": "SOLUSDT",
+    "interval": "4h",
+    "source": "Binance spot klines (https://data-api.binance.vision/api/v3/klines)",
+    "fetched_at_utc": "2027-01-01T09:13:56+00:00",
+    "first_bar_utc": "2023-01-01T12:00+00:00",
+    "last_bar_utc": "2027-01-01T04:00+00:00",
+    "bars": 8765
+   },
+   "split": {
+    "dev": [
+     "2023-02-13 20:00",
+     "2025-12-31 20:00"
+    ],
+    "holdout": [
+     "2026-01-01 00:00",
+     "2027-01-01 04:00"
+    ]
+   },
+   "gates": {
+    "1_in_sample": {
+     "pass": false,
+     "net_return": -0.7050630298522325,
+     "max_dd": 0.7418700115721224,
+     "trades": 40,
+     "win_rate": 0.2,
+     "profit_factor": 0.3447104755627081,
+     "longest_losing_streak": 11,
+     "worst_month": [
+      "2025-04",
+      -0.18716384929209107
+     ],
+     "avg_trade": -0.023078576374122806,
+     "buy_hold_full": 5.001444390948484,
+     "buy_hold_in_regime": 0.06726916143771267,
+     "hurdle": 0.06726916143771267,
+     "robust_share": 0.0
+    }
+   },
+   "status": "morta",
+   "params_is": {
+    "p": 20,
+    "stop": 2.0
+   },
+   "killed_at": "1_in_sample"
+  },
+  {
+   "family": "bear_rally_fade",
+   "market": "BTCUSDT",
+   "regime": "baixa",
+   "data": {
+    "symbol": "BTCUSDT",
+    "interval": "4h",
+    "source": "Binance spot klines (https://data-api.binance.vision/api/v3/klines)",
+    "fetched_at_utc": "2027-01-01T09:13:55+00:00",
+    "first_bar_utc": "2023-01-01T12:00+00:00",
+    "last_bar_utc": "2027-01-01T04:00+00:00",
+    "bars": 8765
+   },
+   "split": {
+    "dev": [
+     "2023-02-13 20:00",
+     "2025-12-31 20:00"
+    ],
+    "holdout": [
+     "2026-01-01 00:00",
+     "2027-01-01 04:00"
+    ]
+   },
+   "gates": {
+    "1_in_sample": {
+     "pass": false,
+     "net_return": -0.042475864463283775,
+     "max_dd": 0.1465379485418058,
+     "trades": 30,
+     "win_rate": 0.5666666666666667,
+     "profit_factor": 0.9096617789682554,
+     "longest_losing_streak": 3,
+     "worst_month": [
+      "2023-03",
+      -0.07810461582327866
+     ],
+     "avg_trade": -0.0008611105232737098,
+     "buy_hold_full": 3.0253669863603188,
+     "buy_hold_in_regime": 0.24617351868011653,
+     "hurdle": 0.24617351868011653,
+     "robust_share": 0.0
+    }
+   },
+   "status": "morta",
+   "params_is": {
+    "p": 90,
+    "stop": 3.0
+   },
+   "killed_at": "1_in_sample"
+  },
+  {
+   "family": "bear_rally_fade",
+   "market": "ETHUSDT",
+   "regime": "baixa",
+   "data": {
+    "symbol": "ETHUSDT",
+    "interval": "4h",
+    "source": "Binance spot klines (https://data-api.binance.vision/api/v3/klines)",
+    "fetched_at_utc": "2027-01-01T09:13:55+00:00",
+    "first_bar_utc": "2023-01-01T12:00+00:00",
+    "last_bar_utc": "2027-01-01T04:00+00:00",
+    "bars": 8765
+   },
+   "split": {
+    "dev": [
+     "2023-02-13 20:00",
+     "2025-12-31 20:00"
+    ],
+    "holdout": [
+     "2026-01-01 00:00",
+     "2027-01-01 04:00"
+    ]
+   },
+   "gates": {
+    "1_in_sample": {
+     "pass": false,
+     "net_return": -0.027327081081332416,
+     "max_dd": 0.27586922503182754,
+     "trades": 90,
+     "win_rate": 0.5444444444444444,
+     "profit_factor": 1.0136414660891215,
+     "longest_losing_streak": 4,
+     "worst_month": [
+      "2023-03",
+      -0.07804340096831897
+     ],
+     "avg_trade": 0.0001509221195766808,
+     "buy_hold_full": 0.9741968058249846,
+     "buy_hold_in_regime": -0.12621896021641946,
+     "hurdle": 0.0,
+     "robust_share": 0.0
+    }
+   },
+   "status": "morta",
+   "params_is": {
+    "p": 80,
+    "stop": 3.0
+   },
+   "killed_at": "1_in_sample"
+  },
+  {
+   "family": "bear_rally_fade",
+   "market": "SOLUSDT",
+   "regime": "baixa",
+   "data": {
+    "symbol": "SOLUSDT",
+    "interval": "4h",
+    "source": "Binance spot klines (https://data-api.binance.vision/api/v3/klines)",
+    "fetched_at_utc": "2027-01-01T09:13:56+00:00",
+    "first_bar_utc": "2023-01-01T12:00+00:00",
+    "last_bar_utc": "2027-01-01T04:00+00:00",
+    "bars": 8765
+   },
+   "split": {
+    "dev": [
+     "2023-02-13 20:00",
+     "2025-12-31 20:00"
+    ],
+    "holdout": [
+     "2026-01-01 00:00",
+     "2027-01-01 04:00"
+    ]
+   },
+   "gates": {
+    "1_in_sample": {
+     "pass": true,
+     "net_return": 0.5036659161588171,
+     "max_dd": 0.24671667387257823,
+     "trades": 92,
+     "win_rate": 0.5434782608695652,
+     "profit_factor": 1.4639091070666772,
+     "longest_losing_streak": 4,
+     "worst_month": [
+      "2024-05",
+      -0.13491879174139632
+     ],
+     "avg_trade": 0.005737814062445004,
+     "buy_hold_full": 5.001444390948484,
+     "buy_hold_in_regime": 0.06726916143771267,
+     "hurdle": 0.06726916143771267,
+     "robust_share": 1.0
+    },
+    "2_is_permutation": {
+     "p_value": 0.01740506329113924,
+     "permutations": 631,
+     "beaten_by": 10,
+     "pass": false,
+     "early_stop": true
+    }
+   },
+   "status": "morta",
+   "params_is": {
+    "p": 80,
+    "stop": 3.0
+   },
+   "killed_at": "2_is_permutation"
+  }
+ ],
+ "board": {
+  "alta": {
+   "champion": null,
+   "challengers": [],
+   "routing": {
+    "BTCUSDT": {
+     "champion": null,
+     "challengers": []
+    },
+    "ETHUSDT": {
+     "champion": null,
+     "challengers": []
+    },
+    "SOLUSDT": {
+     "champion": null,
+     "challengers": []
+    }
+   }
+  },
+  "lateral": {
+   "champion": null,
+   "challengers": [],
+   "routing": {
+    "BTCUSDT": {
+     "champion": null,
+     "challengers": []
+    },
+    "ETHUSDT": {
+     "champion": null,
+     "challengers": []
+    },
+    "SOLUSDT": {
+     "champion": null,
+     "challengers": []
+    }
+   }
+  },
+  "baixa": {
+   "champion": null,
+   "challengers": [],
+   "routing": {
+    "BTCUSDT": {
+     "champion": null,
+     "challengers": []
+    },
+    "ETHUSDT": {
+     "champion": null,
+     "challengers": []
+    },
+    "SOLUSDT": {
+     "champion": null,
+     "challengers": []
+    }
+   }
+  }
+ }
+}
