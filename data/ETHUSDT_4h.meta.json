@@ -2,8 +2,8 @@
   "symbol": "ETHUSDT",
   "interval": "4h",
   "source": "Binance spot klines (https://data-api.binance.vision/api/v3/klines)",
-  "fetched_at_utc": "2027-01-01T14:40:33+00:00",
-  "first_bar_utc": "2023-01-01T16:00+00:00",
-  "last_bar_utc": "2027-01-01T08:00+00:00",
+  "fetched_at_utc": "2027-01-01T17:18:26+00:00",
+  "first_bar_utc": "2023-01-01T20:00+00:00",
+  "last_bar_utc": "2027-01-01T12:00+00:00",
   "bars": 8765
 }
